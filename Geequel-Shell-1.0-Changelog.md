@@ -21,3 +21,4 @@
 * [GEEQUEL-22](https://jira.graphfoundation.org/browse/GEEQUEL-22) - Simplify commenting in geequel-shell bat file
 * [GEEQUEL-23](https://jira.graphfoundation.org/browse/GEEQUEL-23) - Geequel Shell needs proper console output
 * [GEEQUEL-24](https://jira.graphfoundation.org/browse/GEEQUEL-24) - Build config should be in a package that is not ignored
+* [GEEQUEL-25](https://jira.graphfoundation.org/browse/GEEQUEL-25) - Readme needs to have status badge
