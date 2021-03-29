@@ -1,3 +1,7 @@
+## 1.0.0-beta01
+
+* [GEEQUEL-26](https://jira.graphfoundation.org/browse/GEEQUEL-26) - Default password needs changed to allow integration tests to work
+
 ## 1.0.0-alpha01
 
 * [GEEQUEL-1](https://jira.graphfoundation.org/browse/GEEQUEL-1) - Purge all Neo4j and Cypher trademarks
